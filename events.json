@@ -1,0 +1,82 @@
+[
+    {
+        "id": "1822",
+        "year": "1822",
+        "title": "The Difference Engine",
+        "shortDescription": "Charles Babbage conceptualized the first automatic mechanical calculator, laying the structural groundwork for modern computing.",
+        "detailedDescription": "<p>In 1822, Charles Babbage proposed the use of a machine he called the Difference Engine to the Royal Astronomical Society. This mechanical behemoth was designed to calculate and tabulate polynomial functions automatically, intending to eliminate human error from mathematical tables.</p><p>While the machine was never completed in his lifetime due to funding and engineering constraints of the Victorian era, its underlying architecture—featuring a 'mill' (CPU) and 'store' (memory)—became the theoretical blueprint for every modern computer that followed.</p>",
+        "image": "assets/babbage.png"
+    },
+    {
+        "id": "1936",
+        "year": "1936",
+        "title": "The Turing Machine",
+        "shortDescription": "Alan Turing conceptualized a universal machine capable of simulating any computing logic, widely considered the foundation of theoretical computer science.",
+        "detailedDescription": "<p>In his seminal 1936 paper, 'On Computable Numbers', Alan Turing presented a hypothetical device that manipulated symbols on a strip of tape according to a table of rules. This 'a-machine' (automatic machine) proved that some mathematical problems cannot be solved by an algorithm.</p><p>More importantly, Turing outlined a 'Universal Machine' that could simulate the logic of any other computing machine. This concept functionally defines the modern computer: a machine that can run any software program written for it.</p>",
+        "image": "assets/turing.png"
+    },
+    {
+        "id": "1947",
+        "year": "1947",
+        "title": "The First Transistor",
+        "shortDescription": "Invented at Bell Labs, the point-contact transistor revolutionized electronics, paving the way for miniaturized and highly powerful integrated circuits.",
+        "detailedDescription": "<p>John Bardeen, Walter Brattain, and William Shockley at Bell Labs successfully engineered the first working point-contact transistor. By utilizing germanium and gold contacts, they created a solid-state device that could amplify electrical signals and act as a switch.</p><p>This microscopic invention replaced the fragile, power-hungry vacuum tubes that entirely defined early electronics. It paved the way for Moore's Law: the relentless miniaturization of components that allows billions of transistors to fit inside modern smartphone processors.</p>",
+        "image": "assets/transistor.png"
+    },
+    {
+        "id": "1969",
+        "year": "1969",
+        "title": "Birth of ARPANET",
+        "shortDescription": "The first interconnected computer network was established, sending the first message \"LO\" and paving the way for the modern Internet.",
+        "detailedDescription": "<p>Funded by the U.S. Department of Defense under the Advanced Research Projects Agency (ARPA), ARPANET was the world's first packet-switching network. On October 29, 1969, the first message was transmitted from UCLA to the Stanford Research Institute.</p><p>The scientists attempted to send the word 'LOGIN', but the system crashed after 'LO'. Despite this humble beginning, ARPANET formulated the critical TCP/IP protocols that form the backbone of the Internet today.</p>",
+        "image": "assets/arpanet.png"
+    },
+    {
+        "id": "1981",
+        "year": "1981",
+        "title": "The Personal Computer Era",
+        "shortDescription": "The IBM PC was introduced, bringing computing power out of massive laboratories and into homes and office desks worldwide.",
+        "detailedDescription": "<p>In August 1981, IBM released the model 5150, widely known simply as the 'IBM PC'. Priced at $1,565 and featuring an open architecture running Microsoft's MS-DOS operating system, it transformed the computing landscape entirely.</p><p>By establishing hardware standards, the IBM PC spawned an entire ecosystem of 'IBM-compatible' clones. Computing was no longer restricted to elite academic or corporate mainframes; it became a personal tool for productivity and creativity in millions of homes.</p>",
+        "image": "assets/pc.png"
+    },
+    {
+        "id": "1989",
+        "year": "1989",
+        "title": "The World Wide Web",
+        "shortDescription": "Tim Berners-Lee invented the World Wide Web, transforming the Internet into a globally accessible space for information exchange.",
+        "detailedDescription": "<p>Working at CERN in Switzerland, British computer scientist Tim Berners-Lee sought to solve the problem of sharing information seamlessly between scientists across the globe. He proposed an information management system that linked hypertext documents over the internet.</p><p>He subsequently wrote the first web browser, the first web server, and defined HTML (HyperText Markup Language), HTTP (Hypertext Transfer Protocol), and URIs. The Web fundamentally democratized access to human knowledge and catalyzed the digital economy.</p>",
+        "image": "assets/www.png"
+    },
+    {
+        "id": "1998",
+        "year": "1998",
+        "title": "The Search Engine Era",
+        "shortDescription": "Google was founded, introducing the PageRank algorithm that revolutionized how humanity organizes and accesses the exponentially growing World Wide Web.",
+        "detailedDescription": "<p>In September 1998, Larry Page and Sergey Brin founded Google in a Menlo Park garage. Unlike existing search engines that simply matched text queries, Google introduced PageRank—an algorithm that determined a website's relevance by analyzing the number and importance of pages linking back to it.</p><p>This radically improved the quality of search results, making the massive scale of the internet genuinely navigable for the average user, and laying the groundwork for the modern digital advertising infrastructure.</p>",
+        "image": "https://images.unsplash.com/photo-1542626991-cbc4e32524cc?q=80&w=1200&auto=format&fit=crop"
+    },
+    {
+        "id": "2007",
+        "year": "2007",
+        "title": "The Smartphone Revolution",
+        "shortDescription": "The introduction of the modern smartphone seamlessly integrated computing, communication, and internet access into a pocket-sized device.",
+        "detailedDescription": "<p>On January 9, 2007, Steve Jobs took the stage to announce a device combining an iPod, a mobile phone, and a breakthrough internet communicator. Removing the physical keyboard entirely, it featured a revolutionary multi-touch interface that redefined human-computer interaction.</p><p>The era of mobile computing had begun. The smartphone subsequently shifted society's relationship with technology, placing high-speed internet, GPS, high-resolution cameras, and global application ecosystems in the hands of billions of people.</p>",
+        "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?q=80&w=1200&auto=format&fit=crop"
+    },
+    {
+        "id": "2009",
+        "year": "2009",
+        "title": "Bitcoin and Blockchain",
+        "shortDescription": "Satoshi Nakamoto mined the Genesis Block of Bitcoin, introducing the first decentralized, peer-to-peer cryptographic currency and blockchain technology.",
+        "detailedDescription": "<p>On January 3, 2009, the pseudonymous creator(s) Satoshi Nakamoto mined the first block (the Genesis Block) of the Bitcoin network. It introduced a radical concept: a completely decentralized digital currency that operated without any central bank or single administrator.</p><p>The underlying public ledger technology, known as the blockchain, utilized cryptographic proof to ensure transaction integrity. This decentralized ledger technology has since inspired thousands of cryptocurrencies and spawned entirely new paradigms in decentralized finance and distributed computing.</p>",
+        "image": "https://images.unsplash.com/photo-1518546305927-5a555bb7020d?q=80&w=1200&auto=format&fit=crop"
+    },
+    {
+        "id": "2022",
+        "year": "2022+",
+        "title": "The Dawn of Generative AI",
+        "shortDescription": "Advanced AI models achieved unprecedented capability in understanding and generating human-like text and images, marking a new era in human-computer interaction.",
+        "detailedDescription": "<p>The public release of models like ChatGPT, Midjourney, and Stable Diffusion demonstrated that artificial intelligence had crossed a profound threshold. Utilizing massive transformer architectures, these Generative AI systems demonstrated unexpected capabilities in reasoning, coding, structural composition, and creative generation.</p><p>We are currently experiencing a paradigm shift where computers are transitioning from being mere tools of execution to collaborative partners capable of dynamic semantic understanding.</p>",
+        "image": "assets/ai.png"
+    }
+]

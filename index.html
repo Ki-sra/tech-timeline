@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Timeline: The Journey of Innovation</title>
+    <meta name="description" content="A visual timeline of the most important technological events from the beginning to the modern era.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div id="bg-particles"></div>
+    <header class="hero">
+        <div class="theme-switch-wrapper">
+            <label class="theme-switch" for="checkbox" aria-label="Toggle Theme">
+                <input type="checkbox" id="checkbox" />
+                <div class="slider round">
+                    <span class="icon-light">☀️</span>
+                    <span class="icon-dark">🌙</span>
+                </div>
+            </label>
+        </div>
+        <h1>Evolution of Technology</h1>
+        <p>A journey through the milestones that shaped our digital world.</p>
+    </header>
+
+    <main class="timeline-container">
+        <div class="timeline-line"></div>
+        
+        <!-- Timeline Item 1 -->
+        <article class="timeline-item left">
+            <div class="timeline-content">
+                <time datetime="1822">1822</time>
+                <h2>The Difference Engine</h2>
+                <p>Charles Babbage conceptualized the first automatic mechanical calculator, laying the structural groundwork for modern computing.</p>
+                <img src="assets/babbage.png" alt="Concept art of Charles Babbage's Difference Engine" loading="lazy">
+            </div>
+        </article>
+
+        <!-- Timeline Item 2: Turing Machine -->
+        <article class="timeline-item right">
+            <div class="timeline-content">
+                <time datetime="1936">1936</time>
+                <h2>The Turing Machine</h2>
+                <p>Alan Turing conceptualized a universal machine capable of simulating any computing logic, widely considered the foundation of theoretical computer science.</p>
+                <img src="assets/turing.png" alt="Cinematic visualization of a conceptual Turing Machine" loading="lazy">
+            </div>
+        </article>
+
+        <!-- Timeline Item 3: Transistor -->
+        <article class="timeline-item left">
+            <div class="timeline-content">
+                <time datetime="1947">1947</time>
+                <h2>The First Transistor</h2>
+                <p>Invented at Bell Labs, the point-contact transistor revolutionized electronics, paving the way for miniaturized and highly powerful integrated circuits.</p>
+                <img src="assets/transistor.png" alt="Macro shot of the first point-contact transistor" loading="lazy">
+            </div>
+        </article>
+
+        <!-- Timeline Item 4: ARPANET -->
+        <article class="timeline-item right">
+            <div class="timeline-content">
+                <time datetime="1969">1969</time>
+                <h2>Birth of ARPANET</h2>
+                <p>The first interconnected computer network was established, sending the first message "LO" and paving the way for the modern Internet.</p>
+                <img src="assets/arpanet.png" alt="Visualization of ARPANET glowing nodes" loading="lazy">
+            </div>
+        </article>
+
+        <!-- Timeline Item 5: PC Era -->
+        <article class="timeline-item left">
+            <div class="timeline-content">
+                <time datetime="1981">1981</time>
+                <h2>The Personal Computer Era</h2>
+                <p>The IBM PC was introduced, bringing computing power out of massive laboratories and into homes and office desks worldwide.</p>
+                <img src="assets/pc.png" alt="Vintage 1980s personal computer" loading="lazy">
+            </div>
+        </article>
+
+        <!-- Timeline Item 6: WWW -->
+        <article class="timeline-item right">
+            <div class="timeline-content">
+                <time datetime="1989">1989</time>
+                <h2>The World Wide Web</h2>
+                <p>Tim Berners-Lee invented the World Wide Web, transforming the Internet into a globally accessible space for information exchange.</p>
+                <img src="assets/www.png" alt="World Wide Web" loading="lazy">
+            </div>
+        </article>
+
+        <!-- Timeline Item 7: Google/Search Engine Era -->
+        <article class="timeline-item left">
+            <div class="timeline-content">
+                <time datetime="1998">1998</time>
+                <h2>The Search Engine Era</h2>
+                <p>Google was founded, introducing the PageRank algorithm that revolutionized how humanity organizes and accesses the exponentially growing World Wide Web.</p>
+                <img src="https://images.unsplash.com/photo-1542626991-cbc4e32524cc?q=80&w=600&auto=format&fit=crop" alt="Server room representing Google Search" loading="lazy">
+            </div>
+        </article>
+
+        <!-- Timeline Item 8: Smartphone -->
+        <article class="timeline-item right">
+            <div class="timeline-content">
+                <time datetime="2007">2007</time>
+                <h2>The Smartphone Revolution</h2>
+                <p>The introduction of the modern smartphone seamlessly integrated computing, communication, and internet access into a pocket-sized device.</p>
+                <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?q=80&w=600&auto=format&fit=crop" alt="The Smartphone Revolution" loading="lazy">
+            </div>
+        </article>
+
+        <!-- Timeline Item 9: Bitcoin -->
+        <article class="timeline-item left">
+            <div class="timeline-content">
+                <time datetime="2009">2009</time>
+                <h2>Bitcoin and Blockchain</h2>
+                <p>Satoshi Nakamoto mined the Genesis Block of Bitcoin, introducing the first decentralized, peer-to-peer cryptographic currency and blockchain technology.</p>
+                <img src="https://images.unsplash.com/photo-1518546305927-5a555bb7020d?q=80&w=600&auto=format&fit=crop" alt="Bitcoin and Blockchain" loading="lazy">
+            </div>
+        </article>
+
+        <!-- Timeline Item 10: Gen AI -->
+        <article class="timeline-item right">
+            <div class="timeline-content">
+                <time datetime="2022">2022+</time>
+                <h2>The Dawn of Generative AI</h2>
+                <p>Advanced AI models achieved unprecedented capability in understanding and generating human-like text and images, marking a new era in human-computer interaction.</p>
+                <img src="assets/ai.png" alt="Futuristic AI brain visualization" loading="lazy">
+            </div>
+        </article>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Tech Timeline. Built for the future.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
